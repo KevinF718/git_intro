@@ -1,1 +1,2 @@
-"Kevin Frias" 
+Kevin Frias 
+kf@oregonstate.edu
